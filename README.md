@@ -65,8 +65,9 @@ clasp push        # 推到 Apps Script（会替换线上所有文件）
 git push          # 推到 GitHub
 ```
 
-> `appsscript.json` 里如果写了 `oauthScopes`，要加上 `https://www.googleapis.com/auth/script.send_mail`，
-> 不然发不了提醒邮件。没写这一项就不用管，Apps Script 会自动识别。
+> `appsscript.json` 里手动列出了 `oauthScopes`，所以 Apps Script 不会自动识别权限。
+> 代码里用到新的 Google 服务时，要把对应的 scope 加进这个列表，否则运行时会报
+> "Specified permissions are not sufficient"。
 
 ### 方法 B：手动复制
 
