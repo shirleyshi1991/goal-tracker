@@ -1,0 +1,6 @@
+# clasp：项目 ID 和本机登录凭据，不进仓库
+.clasp.json
+.clasprc.json
+
+node_modules/
+.DS_Store

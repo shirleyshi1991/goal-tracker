@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Goal Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Goal Tracker</h1>
+    <p class="lead">A personal goal tracking pipeline: Google Health → Google Sheets → dashboard.</p>
+
+    <p>Goal Tracker is a small, non-commercial Google Apps Script project used by one person to track their own
+      habits, food and fitness goals. Twice a day it reads that person's own daily steps, Active Zone Minutes,
+      exercise sessions, calories burned and body weight from the Google Health API (read-only), and writes them
+      into their own Google Sheet. A private dashboard then shows progress toward their goals.</p>
+
+    <ul>
+      <li>Used only by its author, not offered to the public</li>
+      <li>Read-only access, granted through Google OAuth consent</li>
+      <li>No server of its own: data stays in the user's own Google account</li>
+    </ul>
+
+    <p>
+      <a class="button" href="privacy.html">Privacy Policy</a>
+      <a class="button secondary" href="https://github.com/shirleyshi1991/goal-tracker">Source code</a>
+    </p>
+
+    <hr>
+    <p lang="zh-CN">个人自用的目标追踪工具：每天以只读方式读取本人在 Google Health（Fitbit）里的数据，写进本人的 Google 表格，用来追踪个人目标。
+      详见<a href="privacy.html">隐私政策</a>。</p>
+  </main>
+</body>
+</html>

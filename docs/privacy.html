@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Goal Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p class="crumb"><a href="./">Goal Tracker</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: 2026-12-14</p>
+
+    <h2>What this app is</h2>
+    <p>Goal Tracker is a personal, non-commercial Google Apps Script project. It is used only by its author to copy
+      their own health and fitness data into their own Google Sheet, so they can track personal goals.
+      It is not offered to the public and has no other users.</p>
+
+    <h2>Data the app accesses</h2>
+    <p>With the user's explicit consent through Google OAuth, the app requests <strong>read-only</strong> access to
+      these Google Health API scopes:</p>
+    <ul>
+      <li><code>googlehealth.activity_and_fitness.readonly</code>: daily steps, Active Zone Minutes, exercise
+        sessions and total calories burned</li>
+      <li><code>googlehealth.health_metrics_and_measurements.readonly</code>: body weight</li>
+    </ul>
+
+    <h2>How the data is used</h2>
+    <ul>
+      <li>The data is written into a Google Sheet that the user owns, in their own Google account.</li>
+      <li>It is used only to show the user their own progress toward personal goals.</li>
+      <li>The app never writes to, changes or deletes any data in Google Health or Fitbit.</li>
+    </ul>
+
+    <h2>Sharing, storage and retention</h2>
+    <ul>
+      <li>The data is not sold, shared or transferred to any third party, and is not used for advertising.</li>
+      <li>The app has no server of its own. The data lives only in the user's Google Sheet and Google Apps Script
+        project, under the user's own Google account.</li>
+      <li>OAuth tokens are stored in the Apps Script project's user properties and are never published.</li>
+      <li>The user can delete the data at any time by deleting the rows or the Sheet, and can revoke access at
+        <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    </ul>
+
+    <h2>Google API Services User Data Policy</h2>
+    <p>The use and transfer of information received from Google APIs will adhere to the
+      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      including the Limited Use requirements.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy can be raised at
+      <a href="https://github.com/shirleyshi1991/goal-tracker/issues">github.com/shirleyshi1991/goal-tracker/issues</a>.</p>
+
+    <hr>
+
+    <h2 lang="zh-CN">中文摘要</h2>
+    <div lang="zh-CN">
+      <p>Goal Tracker 是作者个人自用的 Apps Script 项目，不对外提供。经本人通过 Google OAuth 同意后，它以只读方式读取本人的步数、
+        运动、总消耗和体重，写进本人自己的 Google 表格，只用于追踪个人目标。数据不出售、不分享给任何第三方，不用于广告，
+        应用也没有自己的服务器。随时可以删除表格数据，或在 Google 账号的权限页面撤销授权。</p>
+    </div>
+  </main>
+</body>
+</html>
