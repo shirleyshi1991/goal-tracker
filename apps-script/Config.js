@@ -24,6 +24,7 @@ const SHEET_NAME = 'Health Daily';
 const TZ = 'Europe/Berlin';
 const API = 'https://health.googleapis.com/v4/users/me/dataTypes/';
 const SOURCE_LABEL = 'Google Health API';
+const MIN_EXERCISE_MINUTES = 5; // 短于这个分钟数的运动记录不同步
 const HEALTH_SCOPES = [
   'https://www.googleapis.com/auth/googlehealth.activity_and_fitness.readonly',
   'https://www.googleapis.com/auth/googlehealth.health_metrics_and_measurements.readonly',

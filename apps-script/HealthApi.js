@@ -34,6 +34,7 @@ function exercises_(startStr, endStr) {
         sec = (new Date(e.interval.endTime) - new Date(e.interval.startTime)) / 1000;
       }
       const min = Math.round(sec / 60);
+      if (min < MIN_EXERCISE_MINUTES) return; // 误触或自动识别出来的极短记录，不算
       const name = e.displayName || e.exerciseType || 'Exercise';
       if (!out[day]) out[day] = { names: [], minutes: 0 };
       out[day].names.push(name + ' ' + min + 'min');
